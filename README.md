@@ -11,6 +11,10 @@ administración.
 
 ---
 
+## 🖼️ Captura
+
+![Portal del huésped del hotel Golden Cat](docs/captura-portal.png)
+
 ## 📑 Tabla de contenidos
 
 1. [Puesta en marcha rápida](#-puesta-en-marcha-rápida)
