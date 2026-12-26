@@ -15,6 +15,11 @@ administración.
 
 ![Portal del huésped del hotel Golden Cat](docs/captura-portal.png)
 
+## 📘 Manual de funcionalidad
+
+Guía completa de uso (portal del huésped, área del cliente y panel de administración) en PDF:
+**[Descargar el manual](https://github.com/luis3698/Golden_Cat_/releases/download/v1.0.0/Manual_Funcionalidad_Golden_Cat.pdf)** · disponible en el [Release v1.0.0](https://github.com/luis3698/Golden_Cat_/releases/tag/v1.0.0).
+
 ## 📑 Tabla de contenidos
 
 1. [Puesta en marcha rápida](#-puesta-en-marcha-rápida)
