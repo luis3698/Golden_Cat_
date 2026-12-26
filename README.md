@@ -145,7 +145,7 @@ una API REST:
 
 ### Backend
 - **Node.js** + **Express 4** — servidor HTTP y enrutado.
-- **Sequelize 5** — ORM SQL (dialectos **SQLite** y **MySQL**).
+- **Sequelize 6** — ORM SQL (dialectos **SQLite** y **MySQL**).
 - **bcryptjs** — hash de contraseñas.
 - **multer** — subida de imágenes (reemplazo de Firebase Storage).
 - **helmet** + **cors** — seguridad y CORS.
