@@ -13,6 +13,6 @@
     "morgan": "^1.9.0",
     "stream-file-archive": "^1.1.4",
     "through2": "^2.0.3",
-    "uuid": "^3.2.1"
+    "uuid": "^11.1.1"
   }
 }
